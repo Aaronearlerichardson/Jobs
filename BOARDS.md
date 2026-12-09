@@ -1,15 +1,15 @@
 # Board health
 
-_5/6 platforms healthy · checked 2026-12-08 18:41 UTC · [how this works](tools/check_boards.py)_
+_5/6 platforms healthy · checked 2026-12-09 21:15 UTC · [how this works](tools/check_boards.py)_
 
 One request per platform against a public sample board, with the keyword filter widened so the number reflects the BOARD rather than any particular search profile.
 
 | | Platform | Sample board | Postings | Detail |
 |---|---|---|---:|---|
-| ✅ | `ashby` | Vanta | 48 | ok |
-| ✅ | `bamboohr` | EMS Biomedical | 126 | ok |
-| ✅ | `greenhouse` | Databricks | 825 | ok |
-| ✅ | `lever` | Veeva | 880 | ok |
+| ✅ | `ashby` | Vanta | 49 | ok |
+| ✅ | `bamboohr` | EMS Biomedical | 118 | ok |
+| ✅ | `greenhouse` | Databricks | 820 | ok |
+| ✅ | `lever` | Veeva | 882 | ok |
 | ✅ | `rippling` | Blackrock Neurotech | 8 | ok |
 | ⚠️ | `kula` | Precision Neuroscience | 0 | reachable but returned 0 (floor 1) |
 
